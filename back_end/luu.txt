@@ -1,0 +1,6 @@
+#link gg drive cho file lưu trọng số pth
+https://drive.google.com/file/d/1pcx2-t76s_sJUKe7kCKrdWDFUSGToP41/view?usp=drive_link
+
+pip install gdown
+# link gg drive lưu lại quá trình code và train model
+https://colab.research.google.com/drive/1GqYChiew4TIQJfF6sFhKVRW2WVmLoXJd?usp=drive_link
